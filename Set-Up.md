@@ -1,7 +1,7 @@
 This page will walk you through setting up and deploying the website on a Rackspace server.
 
-# Creating the Rackspace Server
+## Creating the Rackspace Server
 
-# Deploying the Website
+## Deploying the Website
 
-# Future Work
+## Future Work

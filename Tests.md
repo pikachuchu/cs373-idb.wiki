@@ -1,1 +1,3 @@
-# Unit Tests of the Models
+Unit tests for the models can be found in [tests.py](https://github.com/pikachuchu/cs373-idb/blob/master/tests.py). These tests use Python's [unittest framework](https://docs.python.org/3/library/unittest.html), which provides tools for creating automated tests in an object-oriented way. Currently, the models are still being set-up, so the tests cannot be run.
+
+The following is a brief description of the tests we have:

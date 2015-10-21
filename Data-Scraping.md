@@ -1,4 +1,4 @@
-In order to get all the data necessary for the website, we used the [Congress API](https://sunlightlabs.github.io/congress/) from Sunlight Labs and the [GovTrack API](https://www.govtrack.us/developers/api). Read below for our methodology on collecting [representative](/collecting-representative-data), [committee](/collecting-committee-data), and [bill](/collecting-bill-data) data.
+In order to get all the data necessary for the website, we used the [Congress API](https://sunlightlabs.github.io/congress/) from Sunlight Labs and the [GovTrack API](https://www.govtrack.us/developers/api). Read below for our methodology on collecting [representative](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-representative-data), [committee](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-committee-data), and [bill](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-bill-data) data.
 
 ## Collecting Representative Data
 

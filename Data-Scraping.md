@@ -28,4 +28,4 @@ The full list of filters used for collecting bill data from http://congress.api.
 - history.senate_passage_result__exists=true (the Senate has taken action on the bill)
 - committee_ids={current committee id}
 
-In order to tie bills into representatives, we also added information on the bill's sponsor, who is the first Congress member out of potentially many others to introduce the bill (source: [Wikipedia](https://en.wikipedia.org/wiki/Sponsor_(legislative)).
+In order to tie bills into representatives, we also added information on the bill's sponsor, who is the first Congress member out of potentially many others to introduce the bill (source: [Wikipedia](https://en.wikipedia.org/wiki/Sponsor_(legislative))).

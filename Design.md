@@ -1,0 +1,2 @@
+- [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
+- [Backend Design](https://github.com/pikachuchu/cs373-idb/wiki/Backend-Design)

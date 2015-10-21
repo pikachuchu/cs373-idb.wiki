@@ -10,7 +10,8 @@ You should be able to host the website on any server with python3 installed, but
 5. Add an ssh key.
 6. Start the server.
 
-After the server has been created,
+After the server has been created:
+
 1. Log into the server with `ssh -i .ssh/id_rsa root@my.server.ipv4.address`.
 2. Run the following commands to secure the server:
     wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh

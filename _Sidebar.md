@@ -1,0 +1,7 @@
+- Introduction
+- Set-Up
+- Design
+  - Frontend
+  - Backend
+- Data Scraping
+- Tests

@@ -6,7 +6,7 @@ You should be able to host the website on any server with python3 installed, but
 1. Create a developer account on [Rackspace.com](http://www.rackspace.com/). New accounts get $50 credit/month for a year.
 2. Log in to https://mycloud.rackspace.com.
 3. Click `Create server` and choose the Ubuntu 14.04 image.
-4. Choose the "General Purpose" flavor.
+4. Choose the `General Purpose` flavor.
 5. Add an ssh key.
 6. Start the server.
 
@@ -22,3 +22,27 @@ After the server has been created:
 3. Log out and log back in as the non-root user.
 
 ## Setting up the Project
+1. Run `sudo apt-get install screen python3 python3-pip python-virtualenv` to install dependencies.
+2. Clone the project with `git clone git@github.com:pikachuchu/cs373-idb.git`. Make sure to generate and add an ssh key to Github!
+3. Navigate to the project directory: `cd cs373-idb`.
+4. Set-up a python virtual environment with `virtualenv my-venv` followed by `source my-venv/bin/activate`.
+5. Run `pip3 install flask`.
+
+## Deploying the Website
+Currently, we can only manually deploy to the website. Eventually, we should set-up an automatic deploy on commits to the master branch. Additionally, nginx should also be set-up to serve the website.
+
+Here are the steps for deploying the website for the first time:
+
+1. Run `sudo ufw allow <port number>` to open up the port the website will be deployed to.
+2. Start a screen session with `screen -S politician-hub-website`.
+3. Run `python3 app.py`.
+4. Navigate to <server-ip-address>:<port number> to view the website.
+5. Detach the screen session with `Ctrl-a d`.
+
+Here are the steps for redeploying the website:
+
+1. Attach to the running screen session with `screen -r politician-hub-website`.
+2. Kill the running app and get the latest changes with `git pull`.
+3. Restart the app with `python3 app.py`.
+4. Detach the screen session with `Ctrl-a d`.
+

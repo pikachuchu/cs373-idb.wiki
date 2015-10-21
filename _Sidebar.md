@@ -1,12 +1,11 @@
-[Introduction](https://github.com/pikachuchu/cs373-idb/wiki/Introduction)
+#### [Introduction](https://github.com/pikachuchu/cs373-idb/wiki/Introduction)
 
-[Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
+#### [Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
 
-[Design](https://github.com/pikachuchu/cs373-idb/wiki/Design)
+#### [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
 
-  - [Frontend](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
-  - [Backend](https://github.com/pikachuchu/cs373-idb/wiki/Backend-Design)
+#### [Backend Design](https://github.com/pikachuchu/cs373-idb/wiki/Backend-Design)
 
-[Data Scraping](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping)
+#### [Data Scraping](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping)
 
-[Tests](https://github.com/pikachuchu/cs373-idb/wiki/Tests)
+#### [Tests](https://github.com/pikachuchu/cs373-idb/wiki/Tests)

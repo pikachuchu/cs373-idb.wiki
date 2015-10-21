@@ -1,3 +1,5 @@
+#### [Home](https://github.com/pikachuchu/cs373-idb/wiki)
+
 #### [Introduction](https://github.com/pikachuchu/cs373-idb/wiki/Introduction)
 
 #### [Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)

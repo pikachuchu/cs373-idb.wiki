@@ -1,0 +1,1 @@
+This page details out how to setup the project and deploy the website to a server on Rackspace.

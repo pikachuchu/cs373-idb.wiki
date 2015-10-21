@@ -15,9 +15,9 @@ After the server has been created:
 1. Log into the server with `ssh -i .ssh/id_rsa root@my.server.ipv4.address`.
 2. Run the following commands to secure the server:
 
-    wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh
-    chmod u+x secure.sh
-    ./secure.sh <non-root username>
+    - `wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh`
+    - `chmod u+x secure.sh`
+    - `./secure.sh <non-root username>`
 
 3. Log out and log back in as the non-root user.
 

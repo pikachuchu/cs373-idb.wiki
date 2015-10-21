@@ -17,3 +17,15 @@ In order to collect data on the committees, we first did a GET request on https:
 One difficulty we encountered in the data returned from GovTrack was that some of the committee data was nested as the value for the "committee" key while others were at the top level object. This was simply solved by checking if the the value of "committee" was null and handling the cases accordingly.
 
 ## Collecting Bill Data
+
+The last piece of data was the bills that had been introduced to Congress. Since there are over 12,000 active bills, we ended up limiting our data to a subset. At first, we wanted to only sort by the most recent bills and gather information on the first few hundred, but we decided that this might not give us the best subset to use if we wanted to include all the Congressional committees. Fortunately, the Sunlight Labs API gave us the option to filter bills by committee_id. This allowed us to go through all the committees and get at most 5 bills that corresponded with each committee. Due to the overlap, we ended up with just 138 bills, so we may consider adding more in the future.
+
+The full list of filters used for collecting bill data from http://congress.api.sunlightfoundation.com/bills is below:
+
+- history.active=true (the bill is active)
+- order=last_action_at (sort by most recent)
+- history.house_passage_result__exists=true (the House of Representatives has taken action on the bill)
+- history.senate_passage_result__exists=true (the Senate has taken action on the bill)
+- committee_ids={current committee id}
+
+In order to tie bills into representatives, we also added information on the bill's sponsor, who is the first Congress member out of potentially many others to introduce the bill (source: [Wikipedia](https://en.wikipedia.org/wiki/Sponsor_(legislative)).

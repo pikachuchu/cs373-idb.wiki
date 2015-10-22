@@ -46,3 +46,5 @@ Here are the steps for redeploying the website:
 3. Restart the app with `python3 app.py`.
 4. Detach the screen session with `Ctrl-a d`.
 
+## Setting up Namecheap Domain Name
+We were able to get a free .me domain for a year from [Namecheap](https://www.namecheap.com/). After obtaining our desired domain, we had to add a DNS record to tie in the server's IP address to the domain. The address record type is A (Address), which "allows you to associate a host with an IPv4 address. The IP address that you use does not have to be on your network." (Source: [Namecheap Support](https://www.namecheap.com/support/knowledgebase/article.aspx/434/78/how-do-i-set-up-host-records-for-a-domain)). After adding the record, it took about 30 minutes for it to propagate.

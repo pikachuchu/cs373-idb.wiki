@@ -1,5 +1,6 @@
 Unit tests for the models can be found in [tests.py](https://github.com/pikachuchu/cs373-idb/blob/master/tests.py). These tests use Python's [unittest framework](https://docs.python.org/3/library/unittest.html), which provides tools for creating automated tests in an object-oriented way. Currently, the models are still being set-up, so the tests cannot be run.
 
+### Tests for Models
 Each of the models has four unit tests all of which operate off one instance of the database.  The following is a brief description of the tests we have:
 
 #### Test type 1: Writing
@@ -11,6 +12,7 @@ For test three, we check our ability to filter on a specific field.  After creat
 #### Test type 4: Deleting
 Lastly, we test the ability to delete rows out of the data base.
 
+### Tests for Associations
 In addition, each of the tables for associations (bill_committees, votes, committee_members) has three unit tests. The following is a brief description of those tests:
 
 #### Test type 1: Writing

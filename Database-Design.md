@@ -1,60 +1,57 @@
 ## Database Models
-### Representatives
+### Legislators
 This model tracks members of both the House and Senate including media and contact information.  
 
-    class rep(Base):
-    __tablename__ = 'rep'
-    id = Column(Integer, primary_key=True)
-    first_name = Column(String)
-    last_name = Column(String)
-    chamber = Column(String)
-    gender = Column(String)
-    birthday = Column(String)
-    party = Column(String)
-    state = Column(String)
-    twitter = Column(String)
-    youtube = Column(String)
-    website = Column(String)
-    contact_form = Column(String)
-    image = Column(String)
-    committees = relationship("committee", secondary=rep_committee_table)
+    class legislator(Base):
+        __tablename__ = 'legislators'
+        id = Column(Integer, primary_key=True)
+        first_name = Column(String(80))
+        last_name = Column(String(80))
+        chamber = Column(String(80))
+        gender = Column(String(80))
+        birthday = Column(String(80))
+        party = Column(String(80))
+        state = Column(String(80))
+        twitter = Column(String(80))
+        website = Column(String(80))
+        bio_guide = Column(String(80))
+        contact_form = Column(String(2048))
+        image = Column(String(2048))
 
-    search_vector = Column(TSVectorType('first_name', 'last_name', 'chamber', 'party', 'state'))
-    )
-
-The id for the representative is a unique identification used across API's, in particular GovTrack and Sunlight API's.  This allows us to cross reference data when establishing the many to many relationships between representatives and committees.  
+The id for the legislator is the primary key in our database. The bio_guide is used across API's, in particular GovTrack and Sunlight API's and allowed us to cross-reference data when establishing the many to many relationships between legislators and committees and between legislators and bills.
 
 ### Committees
 This model stores data for all committees including subcommittees.   
 
     class committee(Base):
-    __tablename__ = 'committee'
-    id = Column(String, primary_key=True)
-    name = Column(String)
-    chamber = Column(String)
-    website = Column(String)
-    jurisdiction = Column(Text)
-    fk_chair = Column(Integer, ForeignKey("rep.id"))
+        __tablename__ = 'committees'
+        id = Column(Integer, primary_key=True)
+        name = Column(String(256))
+        chamber = Column(String(80))
+        website = Column(String(80))
+        jurisdiction = Column(Text)
+        is_subcommittee = Column(Boolean)
+        committee_id = Column(String(80))
+        fk_chair = Column(Integer, nullable=True)
 
-    search_vector = Column(TSVectorType('name', 'chamber', 'chair'))
-    )
-
-We construct these directly from an API call Sunlight.  The committee chair links back to one representative which we are able to determine in our database according to the uniform id.  There is a variable field, jurisdiction, which acts as a general description of the committee.  This field is often empty in subcommittees.
+We construct these directly from an API call to Sunlight Labs.  The committee chair links back to one legislator which we are able to determine in our database according to the legislator's id.  There is a variable field, jurisdiction, which acts as a general description of the committee.  This field is often empty in subcommittees.
 
 ### Bills
 The bills model contains the general status of a bill.
 
     class bill(Base):
-    __tablename__ = 'bill'
-    id = Column(String, primary_key=True)
-    name = Column(String)
-    date_intro = Column(String)
-    house_status = Column(String)
-    senate_status = Column(String)
-    fk_sponsor = Column(Integer, ForeignKey("rep.id"))
-    committees = relationship("committee", secondary=bill_committee_table)
+        __tablename__ = 'bills'
+        id = Column(Integer, primary_key=True)
+        name = Column(Text)
+        bill_id = Column(String(80))
+        bill_type = Column(String(80))
+        date_intro = Column(String(80))
+        house_status = Column(String(80))
+        senate_status = Column(String(80))
+        link = Column(String(2048))
+        current_status_label = Column(Text)
+        current_status_description = Column(Text)
+        current_status = Column(String(80))
+        fk_sponsor = Column(Integer, nullable=True)
 
-    search_vector = Column(TSVectorType('name', 'year', 'result'))
-    )
-
-We base the bill scraping off committees in order to create a diverse relationship between the bill models and committee models.  The result is a subset of bills which are linked back to the various committees which they passed through and committees which are linked to multiple bill models.  Considering the amount of bills stored by the API's, we are currently only grabbing five bills from each committee.
+We base the bill scraping off committees in order to create a diverse relationship between the bill models and committee models.  The result is a subset of bills which are linked back to the various committees which they passed through and committees which are linked to multiple bill models.  Considering the amount of bills stored by the API's, we are currently only grabbing five bills from each committee. In addition, we are getting twenty recent bills per legislator.

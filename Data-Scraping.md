@@ -1,6 +1,6 @@
 In order to get all the data necessary for the website, we used the [Congress API](https://sunlightlabs.github.io/congress/) from Sunlight Labs and the [GovTrack API](https://www.govtrack.us/developers/api). Read below for our methodology on collecting [representative](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-representative-data), [committee](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-committee-data), and [bill](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping#collecting-bill-data) data.
 
-## Collecting Representative Data
+## Collecting Legislator Data
 
 Most of the data on representatives was collected by iterating through all the results of a GET request on https://www.govtrack.us/api/v2/role?current=true&limit=543. These results, however, did not have any data on the committees the representatives were in. In order to get these committees, we queried http://congress.api.sunlightfoundation.com/legislators. At first, we filtered the data by the last name of the representative, but there were several representatives that shared last names. In order to circumvent this problem, we ended up using the bioguide_id. According to the [Sunlight Labs API Documentation on Legislators](https://sunlightlabs.github.io/congress/legislators.html), 
 
@@ -14,11 +14,11 @@ In order to collect data on the committees, we first did a GET request on https:
 
 `official ID of the committee, as it appears in various official sources (Senate, House, and Library of Congress).`
 
-One difficulty we encountered in the data returned from GovTrack was that some of the committee data was nested as the value for the "committee" key while others were at the top level object. This was simply solved by checking if the the value of "committee" was null and handling the cases accordingly.
+One difficulty we encountered in the data returned from GovTrack was that some of the committee data was nested as the value for the "committee" key while others were at the top level object. At first, this was simply solved by checking if the the value of "committee" was null and handling the cases accordingly, but it turned out that we needed data from both the top level and inner objects. After we discovered this, we got the committee_id and name from the top level object and the rest of the data from the inner object if it existed.
 
 ## Collecting Bill Data
 
-The last piece of data was the bills that had been introduced to Congress. Since there are over 12,000 active bills, we ended up limiting our data to a subset. At first, we wanted to only sort by the most recent bills and gather information on the first few hundred, but we decided that this might not give us the best subset to use if we wanted to include all the Congressional committees. Fortunately, the Sunlight Labs API gave us the option to filter bills by committee_id. This allowed us to go through all the committees and get at most 5 bills that corresponded with each committee. Due to the overlap, we ended up with just 138 bills, so we may consider adding more in the future.
+The last piece of data was the bills that had been introduced to Congress. Since there are over 12,000 active bills, we ended up limiting our data to a subset. At first, we wanted to only sort by the most recent bills and gather information on the first few hundred, but we decided that this might not give us the best subset to use if we wanted to include all the Congressional committees. Fortunately, the Sunlight Labs API gave us the option to filter bills by committee_id. This allowed us to go through all the committees and get at most 5 bills that corresponded with each committee. Due to the overlap, we ended up with just 138 bills.
 
 The full list of filters used for collecting bill data from http://congress.api.sunlightfoundation.com/bills is below:
 
@@ -29,3 +29,7 @@ The full list of filters used for collecting bill data from http://congress.api.
 - committee_ids={current committee id}
 
 In order to tie bills into representatives, we also added information on the bill's sponsor, who is the first Congress member out of potentially many others to introduce the bill (source: [Wikipedia](https://en.wikipedia.org/wiki/Sponsor_(legislative))).
+
+Since we wanted to have more bills, we decided to also include the most recent bills that legislators voted on. This was done by getting the bill_id from the votes of each legislator and then getting the information from the APIs.
+
+One of the difficulties with doing this is that some of the bills overlapped, so we could not initially generate our own unique id for each bill. First, we used the bill_id as the key to the dictionary we were building so duplicate bills would not show up. Once we built the initial dictionary, we created a new dictionary using our own unique id for each of the bills.

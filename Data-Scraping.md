@@ -33,3 +33,12 @@ In order to tie bills into representatives, we also added information on the bil
 Since we wanted to have more bills, we decided to also include the most recent bills that legislators voted on. This was done by getting the bill_id from the votes of each legislator and then getting the information from the APIs.
 
 One of the difficulties with doing this is that some of the bills overlapped, so we could not initially generate our own unique id for each bill. First, we used the bill_id as the key to the dictionary we were building so duplicate bills would not show up. Once we built the initial dictionary, we created a new dictionary using our own unique id for each of the bills.
+
+## Creating Association between Bills and Committees
+In order for each bill to reference the committees involved in creating the bill, we created a Python script that iterated through all the bills and created pairs of `(bill_id, committee_id)` that would be added to the `bill_committees` table in the database.
+
+## Creating Association between Legislators and Committees
+In order for each legislator to reference the committees he/she is involved in, we created a Python script that iterated through all the legislators and created pairs of `(legislator_id, committee_id)` that would be added to the `committee_members` table in the database.
+
+## Creating Association between Legislators and Bills
+In order for each legislator to reference the recent bills he/she voted on, we created a Python script that iterated through all the legislators and created pairs of `(legislator_id, bill_id)` that would be added to the `votes` table in the database.

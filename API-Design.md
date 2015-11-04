@@ -8,7 +8,7 @@ Here are the API calls that we support:
 ### Legislator Data
 GET /legislators
 - returns a status code of 200 and a JSON array of all legislators
-- optional arguments to filter by (i.e. GET /api/v1/legislators?chamber=house&state=IL):
+- optional arguments to filter by:
     - bio_guide
     - birthday
     - chamber
@@ -19,6 +19,7 @@ GET /legislators
     - party
     - state
     - twitter
+- sample usage: GET /api/v1/legislators?chamber=house&state=IL
 
 GET /legislators/{legislator_id}
 - returns a status code of 200 and the JSON object for a single representative if `rep_id` exists, and a status code of 404 otherwise

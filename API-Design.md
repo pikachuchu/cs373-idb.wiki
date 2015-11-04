@@ -1,33 +1,49 @@
 
 ## RESTful API
 
-The full documentation of the RESTful API can be found [here](http://docs.politicianhub1.apiary.io/#). This API has not yet been implemented but will eventually support GET requests for representative, committee, and bill data. The data returned from each request is the subset of data that we decided would be most useful to the user.
+The full documentation of the RESTful API can be found [here](http://docs.politicianhub1.apiary.io/#). This API supports GET requests for legislator, committee, and bill data. The data returned from each request is the subset of data that we decided would be most useful to the user.
 
-Here are the API calls that we will support:
+Here are the API calls that we support:
 
-### Representative Data
-GET /reps
-- returns a status code of 200 and a JSON array of all representatives
+### Legislator Data
+GET /legislators
+- returns a status code of 200 and a JSON array of all legislators
+- optional arguments to filter by (i.e. GET /api/v1/legislators?chamber=house&state=IL):
+    - bio_guide
+    - birthday
+    - chamber
+    - first_name
+    - gender
+    - id
+    - last_name
+    - party
+    - state
+    - twitter
 
-GET /rep/{rep_id}
+GET /legislators/{legislator_id}
 - returns a status code of 200 and the JSON object for a single representative if `rep_id` exists, and a status code of 404 otherwise
 
 Fields of Sample JSON Object:
-
-    - "id": 2,
-    - "first_name": "Trent",
-    - "last_name": "Kelly",
-    - "chamber": "house",
-    - "gender": "M",
-    - "birthday": "1973-02-08",
-    - "party": "Republican",
-    - "state": "MS",
-    - "twitter": "reptrentkelly",
-    - "youtube": null,
-    - "website": "http://franks.house.gov",
-    - "contact_form": "http://contact-reptrentkelly.gov",
-    - "committees": [ {"id": "HSIF", "name": "Committee Name" }]
-    - "image_url": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/A000012.jpg"
+    - "bio_guide": "B001236"
+    - "birthday": "1966-10-04"
+    - "chamber": "house"
+    - "committees": [19, 21]
+    - "contact_form": "http://contact-me.gov"
+    - "first_name": "Darin"
+    - "gender": "M"
+    - "id": 1
+    - "image": "https://raw.githubusercontent.com/unitedstates/images/gh-pages/congress/450x550/A000014.jpg"
+    - "last_name": "LaHood"
+    - "party": "Republican"
+    - "state": "IL"
+    - "twitter": null
+    - "votes": [
+           {
+                "bill_id": 6,
+                "result": "Yea"
+           }
+       ]
+    - "website": "https://lahood.house.gov/"
 
 ### Committee Data
 GET /committees

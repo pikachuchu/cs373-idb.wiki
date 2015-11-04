@@ -24,6 +24,7 @@ GET /legislators/{legislator_id}
 - returns a status code of 200 and the JSON object for a single representative if `rep_id` exists, and a status code of 404 otherwise
 
 Fields of Sample JSON Object:
+
     - "bio_guide": "B001236"
     - "birthday": "1966-10-04"
     - "chamber": "house"

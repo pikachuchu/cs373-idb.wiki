@@ -37,12 +37,7 @@ Fields of Sample JSON Object:
     - "party": "Republican"
     - "state": "IL"
     - "twitter": null
-    - "votes": [
-           {
-                "bill_id": 6,
-                "result": "Yea"
-           }
-       ]
+    - "votes": [{ "bill_id": 6, "result": "Yea" }]
     - "website": "https://lahood.house.gov/"
 
 ### Committee Data

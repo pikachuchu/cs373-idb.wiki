@@ -29,21 +29,24 @@ After the server has been created:
 5. Run `pip3 install flask`.
 
 ## Deploying the Website
-Currently, we can only manually deploy to the website. Eventually, we should set-up an automatic deploy on commits to the master branch. Additionally, nginx should also be set-up to serve the website.
+Currently, we can only manually deploy to the website. Eventually, we should set-up an automatic deploy on commits to the master branch.
+
+We are also using Gunicorn, a WSGI (Web Server Gateway Interface) HTTP Server that can be used to serve Flask applications. Since `app.run()` in Flask is only intended for development use, we encountered issues on connections no longer going through. [Here](http://flask.pocoo.org/docs/0.10/deploying/wsgi-standalone/) is a tutorial on how to use gunicorn.
 
 Here are the steps for deploying the website for the first time:
 
 1. Run `sudo ufw allow <port number>` to open up the port the website will be deployed to.
 2. Start a screen session with `screen -S politician-hub-website`.
-3. Run `python3 app.py`.
-4. Navigate to <server-ip-address>:<port number> to view the website.
-5. Detach the screen session with `Ctrl-a d`.
+3. Run `pip3 install gunicorn`.
+4. Run `sudo gunicorn -b 0.0.0.0:80 app:app`.
+5. Navigate to <server-ip-address>:<port number> to view the website.
+6. Detach the screen session with `Ctrl-a d`.
 
 Here are the steps for redeploying the website:
 
 1. Attach to the running screen session with `screen -r politician-hub-website`.
 2. Kill the running app and get the latest changes with `git pull`.
-3. Restart the app with `python3 app.py`.
+3. Restart the app with `sudo gunicorn -b 0.0.0.0:80 app:app`.
 4. Detach the screen session with `Ctrl-a d`.
 
 ## Setting up Namecheap Domain Name

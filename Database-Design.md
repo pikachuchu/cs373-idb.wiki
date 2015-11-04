@@ -55,3 +55,31 @@ The bills model contains the general status of a bill.
         fk_sponsor = Column(Integer, nullable=True)
 
 We base the bill scraping off committees in order to create a diverse relationship between the bill models and committee models.  The result is a subset of bills which are linked back to the various committees which they passed through and committees which are linked to multiple bill models.  Considering the amount of bills stored by the API's, we are currently only grabbing five bills from each committee. In addition, we are getting twenty recent bills per legislator.
+
+## Associations
+We also have three tables dedicated to describing many-to-many associations between the models.
+
+### Committee Members
+This is an association between legislators and committees.
+
+    class committee_member(Base):
+        __tablename__ = 'committee_members'
+        legislator_id = Column(Integer, primary_key=True)
+        committee_id = Column(Integer, primary_key=True)
+
+### Bill Committees
+This is an association between bills and committees.
+
+    class bill_committee(Base):
+        __tablename__ = 'bill_committees'
+        bill_id = Column(Integer, primary_key=True)
+        committee_id = Column(Integer, primary_key=True)
+
+### Votes
+This is an association between legislators and bills.
+
+    class vote(Base):
+        __tablename__ = 'votes'
+        legislator_id = Column(Integer, primary_key=True)
+        bill_id = Column(Integer, primary_key=True)
+        result = Column(String(80))

@@ -2,6 +2,8 @@
 
 #### [Introduction](https://github.com/pikachuchu/cs373-idb/wiki/Introduction)
 
+#### [Use Cases](https://github.com/pikachuchu/cs373-idb/wiki/Use-Cases)
+
 #### [Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
 
 #### [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)

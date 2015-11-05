@@ -1,6 +1,10 @@
 
-## **Use Case:**  Reading Site Information 
-The user is interested in learning about the political actions of particular groups of congress.  In this regard, the user can tailor their search by our models and focus on legislators, committees, or bills proposed.  The intent of the user is to judge the political leanings or goals of the parties involved whether that includes how specific representatives vote on bills, which bills they sponsor, or how the actions of certain committees effect certain bills.  Our goal for this user is the ability to move quickly between political actors and the actions they take in congress.
+## **Use Case:**  Reading General Site Information 
+The user is interested in learning about the political actions of particular groups of congress.  In this regard, the user can tailor their search by our models and focus on legislators, committees, or bills proposed.  The intent of the user is to judge the political leanings or goals of the parties involved whether that includes how specific representatives vote on bills, which bills they sponsor, or how the actions of certain committees effect certain bills.  Our goal for this user is a wide range of options and related areas to choose from in order to allow fast movement to various regions of the site.
+
+## **Use Case:**  Querying Specific Site Information
+The user has specific data in mind that they would like to find.  The site facilitates this through listing, sorting, and making searchable each of our tables with collected information.  Based on the organization of the site, once the particular group, person, or bill is found, the user can then move easily to related parties and find any desired information.  Our goal is to make these searches fast and have highly relevant links to different regions of the site.
+
 
 ## **Use Case:**  Collecting Site Information
 The more advanced user would be able to take advantage of our API and collect data in a programmatic manner.  When doing an API call this user would still receive the information in a similar grouping as the user simply reading the information.  This means the API calls would be useful in determining which calls to make next based the IDs we provide for related parties including bill to committee relationships and vote to legislator relationships.  Our goal for this user is to allow rapid accumulation of data regarding the actions of legislators and organizations within congress.

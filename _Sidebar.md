@@ -15,3 +15,5 @@
 #### [Data Scraping](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping)
 
 #### [Tests](https://github.com/pikachuchu/cs373-idb/wiki/Tests)
+
+#### [Search](https://github.com/pikachuchu/cs373-idb/wiki/Search)

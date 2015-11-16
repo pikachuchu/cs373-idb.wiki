@@ -1,4 +1,4 @@
-Welcome to the Politician Hub wiki! Please click the links on the sidebar to learn more about the project. This project is currently in the second phase of development, and the specifications can be found [here](http://www.cs.utexas.edu/users/downing/cs373/projects/IDB2.html).
+Welcome to the Politician Hub wiki! Please click the links on the sidebar to learn more about the project. This project is currently in the final phase of development, and the specifications can be found [here](http://www.cs.utexas.edu/users/downing/cs373/projects/IDB3.html).
 
 ## Important Links
 - [Website](http://politicianhub.me/)

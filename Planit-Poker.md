@@ -1,4 +1,4 @@
-For the final phase of the project, we planned our work using http://www.planitpoker.com.
+For the final phase of the project, we planned our work using http://www.planitpoker.com. First we created the stories and then each of us gave an estimate on how many story points each story would be. The challenge of this was that we didn't really have the same relative weight of each story point. For the stories we disagreed on, we discussed them in more detail in order to get on the same page.
 
 ## Stories
 

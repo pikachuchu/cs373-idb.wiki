@@ -17,3 +17,5 @@
 #### [Tests](https://github.com/pikachuchu/cs373-idb/wiki/Tests)
 
 #### [Search](https://github.com/pikachuchu/cs373-idb/wiki/Search)
+
+#### [Planit Poker](https://github.com/pikachuchu/cs373-idb/wiki/Planit-Poker)

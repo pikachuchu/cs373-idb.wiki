@@ -1,5 +1,6 @@
 ## Database Models
 The UML diagram for our database models is:
+
 ![](http://yuml.med25b29e1)
 
 ### Legislators

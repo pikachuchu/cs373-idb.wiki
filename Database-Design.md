@@ -3,6 +3,13 @@ The UML diagram for our database models is:
 
 ![](http://yuml.me/d25b29e1)
 
+The associations are:
+- Each bill has one and only one sponsor, which is a legislator.
+- Each legislator has 0 or more votes on bills.
+- Each committee has one and only one committee chair, which is a legislator.
+- Each legislator is in 0 or more committees.
+- Each bill is proposed by 0 or more committees.
+
 ### Legislators
 This model tracks members of both the House and Senate including media and contact information.  
 

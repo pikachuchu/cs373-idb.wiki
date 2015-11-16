@@ -18,3 +18,4 @@ In the process of creating this website, we learned how to use a variety of diff
 - [Planit Poker](http://planitpoker.com/) was used to create stories and assign story points.
 - [Travis CI](https://travis-ci.org/) was used for continuous integration.
 - [unittest](https://docs.python.org/3/library/unittest.html) was used for testing Python code.
+- [Slack](https://slack.com/) was used for group communication.

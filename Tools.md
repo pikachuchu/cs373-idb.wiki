@@ -9,6 +9,7 @@ In the process of creating this website, we learned how to use a variety of diff
 - [Gunicorn](http://gunicorn.org/) was used to deploy the website.
 - [SQLalchemy](http://www.sqlalchemy.org/) was used to interface with the backing database.
 - [MySQL](https://www.mysql.com/) was used for the database.
+- [Rackspace](http://www.rackspace.com/) was used for the production server.
 
 ### Embedding Media Services
 - [Twitter Widgets](https://dev.twitter.com/web/embedded-timelines) were used to embed Twitter timelines for the legislators.

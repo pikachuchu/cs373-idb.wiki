@@ -1,7 +1,7 @@
 ## Database Models
 The UML diagram for our database models is:
 
-![](http://yuml.med25b29e1)
+![](http://yuml.me/d25b29e1)
 
 ### Legislators
 This model tracks members of both the House and Senate including media and contact information.  

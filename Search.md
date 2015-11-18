@@ -11,11 +11,11 @@ Swiftype provides ready-to-use code for basic search functionality, but this did
 
 The API call used for single word searches was:
 
-`https://api.swiftype.com/api/v1/engines/{engine_id}/search.json?q={word}`
+`https://api.swiftype.com/api/v1/public/engines/search.json?q={word}&engine_key={engine_key}`
 
 For multiword searches, two separate API calls were made:
 
-1. `https://api.swiftype.com/api/v1/engines/{engine_id}/search.json?q={word1ANDword2}`
-2. `https://api.swiftype.com/api/v1/engines/{engine_id}/search.json?q={word1ORword2}`
+1. `https://api.swiftype.com/api/v1/public/engines/search.json?q={word1+AND+word2}&engine_key={engine_key}`
+2. `https://api.swiftype.com/api/v1/public/engines/search.json?q={word1+OR+word2}&engine_key={engine_key}`
 
 In order to contextualize the word, we used the `highlight` field of the result, which provided the HTML to bold the words.

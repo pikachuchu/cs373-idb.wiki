@@ -10,7 +10,7 @@ For the final phase of the project, we planned our work using http://www.planitp
 2. Create a search capability that returns a list of links to relevant pages. The search results must be contextualized and clickable. Multi-word search must show clearly marked "and" results followed by "or" results.
 
   - Story Points: 8
-  - Time to Complete:
+  - Time to Complete: 5 hours
 
 3. Add UML diagram and explain associations in technical report.
 
@@ -20,27 +20,27 @@ For the final phase of the project, we planned our work using http://www.planitp
 4. Get comic strip data from the Import Marvel API.
 
   - Story Points: 5
-  - Time to Complete:
+  - Time to Complete: 4 hours
 
 5. Combine Import Marvel API data with Politician Hub data to create webpage.
 
   - Story Points: 5
-  - Time to Complete:
+  - Time to Complete: 6 hours
 
 6. Create a critique of Group 1 (BitsPlease) website.
 
   - Story Points: 2
-  - Time to Complete:
+  - Time to Complete: 1 hour
 
 7. Create a critique of our website.
 
   - Story Points: 2
-  - Time to Complete:
+  - Time to Complete: 1 hour
 
 8. Create a presentation with demo, contributions, unit tests, and critiques.
 
   - Story Points: 5
-  - Time to Complete:
+  - Time to Complete: 2 hours
 
 9. Document search capabilities in the technical report.
 

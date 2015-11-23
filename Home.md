@@ -4,7 +4,7 @@ Welcome to the Politician Hub wiki! Please click the links on the sidebar to lea
 - [Website](http://politicianhub.me/)
 - [Apiary API Documentation](http://docs.politicianhub1.apiary.io/#)
 - [Travis CI](https://travis-ci.org/pikachuchu/cs373-idb)
-- [Presentation](https://speakerdeck.com/pikachuchu/swe-presentation-politician-hub)
+- [Presentation](https://speakerdeck.com/pikachuchu/swe-presentation-politician-hub) ([Google Doc](https://docs.google.com/presentation/d/1LWQfJjBiNFxBM6SCCa8TcVtP5S0kx0M3MrYSXfsfnzE))
 
 ## Contributors
 

@@ -6,7 +6,7 @@
 
 #### [Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
 
-#### [Design]
+#### Design
 
 - [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
 

@@ -6,11 +6,13 @@
 
 #### [Set-Up](https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
 
-#### [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
+#### [Design]
 
-#### [Database Design](https://github.com/pikachuchu/cs373-idb/wiki/Database-Design)
+- [Frontend Design](https://github.com/pikachuchu/cs373-idb/wiki/Frontend-Design)
 
-#### [API Design](https://github.com/pikachuchu/cs373-idb/wiki/API-Design)
+- [Database Design](https://github.com/pikachuchu/cs373-idb/wiki/Database-Design)
+
+- [API Design](https://github.com/pikachuchu/cs373-idb/wiki/API-Design)
 
 #### [Data Scraping](https://github.com/pikachuchu/cs373-idb/wiki/Data-Scraping)
 

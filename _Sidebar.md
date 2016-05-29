@@ -1,7 +1,6 @@
 #### [Home](https://github.com/pikachuchu/cs373-idb/wiki)
 
 - [Introduction](https://github.com/pikachuchu/cs373-idb/wiki/Introduction)
-
 - [Use Cases](https://github.com/pikachuchu/cs373-idb/wiki/Use-Cases)
 
 #### Hosting

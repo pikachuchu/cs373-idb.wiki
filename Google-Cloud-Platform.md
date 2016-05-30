@@ -12,7 +12,7 @@ The [Python Flexible Environment](https://cloud.google.com/appengine/docs/flexib
 
 ### Flask/Flask-SQLAlchemy
 
-[Flask](http://flask.pocoo.org/) is a Python web framework. [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/) is an extension of Flask that provides support for [SQLAlchemy](http://www.sqlalchemy.org/).
+[Flask](http://flask.pocoo.org/) is a Python web framework. [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/) is a Flask extension that provides support for [SQLAlchemy](http://www.sqlalchemy.org/).
 
 ### CloudSQL
 [CloudSQL](https://cloud.google.com/sql/docs/) is a managed MySQL database service. This application is currently using the First Generation, which supports both MySQL 5.5 and 5.6. The Second Generation, which is currently in Beta, supports MySQL 5.6 and 5.7.

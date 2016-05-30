@@ -1,4 +1,4 @@
-Once you have your website deployed, you can point a custom domain to [your-project-id].appspot.com.
+Once you have your website deployed, you can point a custom domain to [your-project-id].appspot.com. It may take a couple of hours for DNS changes to propagate, so don't wait until the last minute to do this!
 
 1. Get a free Namecheap domain at https://nc.me/.
 2. Go to https://console.cloud.google.com/appengine/settings/domains. If you have multiple projects, make sure the correct project is selected.

@@ -5,7 +5,7 @@
 
 #### Hosting
 - [Google Cloud Platform] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform)
-- [Namecheap] (https://github.com/pikachuchu/cs373-idb/wiki/Namecheap)
+- [Namecheap] (https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap)
 - [Old: Hosting with Rackspace] (https://github.com/pikachuchu/cs373-idb/wiki/Set-Up)
 
 #### Design

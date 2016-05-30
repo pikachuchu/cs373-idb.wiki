@@ -7,4 +7,4 @@ That being said, here's an outline of what I did to deploy this application:
 
 ### Deployment
 
-### Issues I ran into:
+### Issues I Ran Into

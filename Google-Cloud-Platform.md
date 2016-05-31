@@ -4,7 +4,11 @@ The version of this application on the [gcloud-platform branch](https://github.c
 
 [Google App Engine](https://cloud.google.com/appengine/) is a platform for building web and mobile applications. Although it is unlikely you'll encounter it for your website in this class, App Engine provides features for automatically scaling your application as you get more users.
 
-The [Python Flexible Environment](https://cloud.google.com/appengine/docs/flexible/python/) on App Engine is built using Docker and allows for both Python 2.7 and 3.4. For a more in-depth overview, see [here](https://cloud.google.com/appengine/docs/flexible/python/runtime#overview).
+The [Python Flexible Environment](https://cloud.google.com/appengine/docs/flexible/python/) on App Engine is built using Docker and allows for both Python 2.7 and 3.4. The default is Python 2.7. In order to use Python 3.4, the `python_version` must be specified in the [app.yaml](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/app.yaml).
+
+[[images/gcp_app_yaml.png]]
+
+For a more in-depth overview, see [here](https://cloud.google.com/appengine/docs/flexible/python/runtime#overview).
 
 ### Gunicorn
 

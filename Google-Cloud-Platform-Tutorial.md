@@ -6,4 +6,3 @@ That being said, here's an outline that is more specific to this application:
 2. [Application Structure] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Application-Structure)
 3. [Deployment Steps] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Deployment)
 4. [Namecheap Domain Setup] (https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap)
-5. [Debugging] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Debugging)

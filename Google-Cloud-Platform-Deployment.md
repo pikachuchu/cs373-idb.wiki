@@ -22,14 +22,14 @@ NOTE: This is not perfect and there definitely can be refactoring done, especial
 |-- .travis.yml           # Travis CI config file
 |-- .gitignore 
 |-- politicianhub/        # contains all code for Flask app
-|   -- __init__.py        # Flask app creation and non-API routes
-|   -- api.py             # API routes
-|   -- data_loader.py     # script that populates database
-|   -- database.py        # code for accessing database
-|   -- marvel.py          # code for accessing Marvel group's API
-|   -- models.py          # SQLAlchemy database models
-|   -- static/            # contains static images, css files
-|   -- templates/         # contains html templates
+|   |-- __init__.py       # Flask app creation and non-API routes
+|   |-- api.py            # API routes
+|   |-- data_loader.py    # script that populates database
+|   |-- database.py       # code for accessing database
+|   |-- marvel.py         # code for accessing Marvel group's API
+|   |-- models.py         # SQLAlchemy database models
+|   |-- static/           # contains static images, css files
+|   |-- templates/        # contains html templates
 |-- data/                 # contains scripts to scrape data from external APIs and JSON files for scraped data
 |-- class_requirements/   # contains additional requirements for the class
 ```

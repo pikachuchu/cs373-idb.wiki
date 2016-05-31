@@ -10,7 +10,6 @@
     - [Application Structure] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Application-Structure)
     - [Deployment Steps] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Deployment)
     - [Namecheap Domain Setup] (https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap)
-    - [Debugging] (https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Debugging)
 - [Rackspace Server] (https://github.com/pikachuchu/cs373-idb/wiki/Hosting-with-Rackspace)
 
 #### Design

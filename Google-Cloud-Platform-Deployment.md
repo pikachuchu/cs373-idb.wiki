@@ -10,26 +10,28 @@ That being said, here's an outline that is more specific to this application:
 2. Follow the [Before you begin](https://cloud.google.com/python/getting-started/using-cloud-sql#before-you-begin) steps.
 
 ### Application Structure
+NOTE: This is not perfect and there definitely can be refactoring done, especially within the politicianhub/ directory.
+
 ```
-|-- app.yaml  
-|-- config.py  
-|-- main.py  
-|-- tests.py  
-|-- requirements.txt  
-|-- makefile  
-|-- .travis.yml  
-|-- .gitignore  
-|-- politicianhub/  
-|   -- __init__.py  
-|   -- api.py  
-|   -- data_loader.py  
-|   -- database.py  
-|   -- marvel.py  
-|   -- models.py  
-|   -- static/  
-|   -- templates/  
-|-- data/  
-|-- class_requirements/  
+|-- app.yaml              # runtime config file for App Engine
+|-- config.py             # config for Flask app
+|-- main.py               # entrypoint to Flask app
+|-- tests.py              # tests for politicianhub/models.py
+|-- requirements.txt      # pip requirements
+|-- makefile
+|-- .travis.yml
+|-- .gitignore 
+|-- politicianhub/        # contains all code for Flask app
+|   -- __init__.py        # Flask app creation and non-API routes
+|   -- api.py             # API routes
+|   -- data_loader.py     # script that populates database
+|   -- database.py        # code for accessing database
+|   -- marvel.py          # code for accessing Marvel group's API
+|   -- models.py          # SQLAlchemy database models
+|   -- static/            # contains static images, css files
+|   -- templates/         # contains html templates
+|-- data/                 # contains scripts to scrape data from external APIs and JSON files for scraped data
+|-- class_requirements/   # additional requirements for the class
 ```
 
 ### Deployment

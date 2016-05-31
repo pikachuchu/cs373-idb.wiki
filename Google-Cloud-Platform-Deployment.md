@@ -11,26 +11,26 @@ That being said, here's an outline that is more specific to this application:
 
 ### Application Structure
 
-├── app.yaml
-├── config.py
-├── main.py
-└── tests.py
-├── requirements.txt
-├── makefile
-├── .travis.yml
-├── .gitignore
-├── politicianhub/
-│   ├── __init__.py
-│   ├── api.py
-│   ├── data_loader.py
-│   ├── database.py
-│   ├── generate_sitemap.py
-│   ├── marvel.py
-│   ├── models.py
-│   ├── static/
-│   └── templates/
-├── data/
-├── class_requirements/
+├── app.yaml  
+├── config.py  
+├── main.py  
+└── tests.py  
+├── requirements.txt  
+├── makefile  
+├── .travis.yml  
+├── .gitignore  
+├── politicianhub/  
+│   ├── __init__.py  
+│   ├── api.py  
+│   ├── data_loader.py  
+│   ├── database.py  
+│   ├── generate_sitemap.py  
+│   ├── marvel.py  
+│   ├── models.py  
+│   ├── static/  
+│   └── templates/  
+├── data/  
+├── class_requirements/  
 
 ### Deployment
 

@@ -7,4 +7,4 @@ That being said, here's an outline that is more specific to this application:
 
 ### Deployment
 
-### Issues I Ran Into
+### Debugging Resources

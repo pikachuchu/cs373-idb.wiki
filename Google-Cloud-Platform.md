@@ -8,7 +8,7 @@ The [Python Flexible Environment](https://cloud.google.com/appengine/docs/flexib
 
 [[images/gcp_app_yaml.png]]
 
-For a more in-depth overview, see [here](https://cloud.google.com/appengine/docs/flexible/python/runtime#overview).
+For a more in-depth overview of the Python Flexible Environment, see [here](https://cloud.google.com/appengine/docs/flexible/python/runtime#overview).
 
 ### Gunicorn
 

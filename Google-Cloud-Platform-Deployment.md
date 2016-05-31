@@ -14,7 +14,7 @@ NOTE: This is not "perfect" and there definitely can be refactoring done, especi
 
 ```
 |-- app.yaml              # runtime config file for App Engine
-|-- config.py             # config for Flask app
+|-- config.py             # config for Flask app, DON'T COMMIT THIS since it contains secrets and passwords
 |-- main.py               # entrypoint to Flask app
 |-- tests.py              # tests for politicianhub/models.py
 |-- requirements.txt      # pip requirements

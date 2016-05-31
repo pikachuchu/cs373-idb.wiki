@@ -20,14 +20,14 @@ That being said, here's an outline that is more specific to this application:
 -- .travis.yml  
 -- .gitignore  
 -- politicianhub/  
-   -- __init__.py  
-   -- api.py  
-   -- data_loader.py  
-   -- database.py  
-   -- marvel.py  
-   -- models.py  
-   -- static/  
-   -- templates/  
+|   -- __init__.py  
+|   -- api.py  
+|   -- data_loader.py  
+|   -- database.py  
+|   -- marvel.py  
+|   -- models.py  
+|   -- static/  
+|   -- templates/  
 -- data/  
 -- class_requirements/  
 

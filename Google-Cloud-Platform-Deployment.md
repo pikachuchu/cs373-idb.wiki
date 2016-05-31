@@ -10,7 +10,7 @@ That being said, here's an outline that is more specific to this application:
 2. Follow the [Before you begin](https://cloud.google.com/python/getting-started/using-cloud-sql#before-you-begin) steps.
 
 ### Application Structure for [gcloud-platform branch](https://github.com/pikachuchu/cs373-idb/tree/gcloud-platform)
-NOTE: This is not "perfect" and there definitely can be refactoring done, especially for the separation of logic within the politicianhub/ directory and for the frontend code. I tried to model this as much as possible after the [sample application](https://github.com/GoogleCloudPlatform/getting-started-python/tree/master/2-structured-data) without spending too much time on it.
+NOTE: This is not "perfect" and there definitely can be refactoring done, especially for the separation of logic within the Python files in the politicianhub/ directory, for the frontend code, and for test configuration. I tried to model this as much as possible after the [sample application](https://github.com/GoogleCloudPlatform/getting-started-python/tree/master/2-structured-data) without spending too much time on it.
 
 ```
 |-- app.yaml              # runtime config file for App Engine

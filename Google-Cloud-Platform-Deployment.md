@@ -10,7 +10,7 @@ That being said, here's an outline that is more specific to this application:
 2. Follow the [Before you begin](https://cloud.google.com/python/getting-started/using-cloud-sql#before-you-begin) steps.
 
 ### Application Structure
-NOTE: This is not perfect and there definitely can be refactoring done, especially within the politicianhub/ directory.
+NOTE: This is not perfect and there definitely can be refactoring done, especially for the separation of logic within the politicianhub/ directory and for the frontend code.
 
 ```
 |-- app.yaml              # runtime config file for App Engine
@@ -19,7 +19,7 @@ NOTE: This is not perfect and there definitely can be refactoring done, especial
 |-- tests.py              # tests for politicianhub/models.py
 |-- requirements.txt      # pip requirements
 |-- makefile
-|-- .travis.yml
+|-- .travis.yml           # Travis CI config file
 |-- .gitignore 
 |-- politicianhub/        # contains all code for Flask app
 |   -- __init__.py        # Flask app creation and non-API routes
@@ -31,7 +31,7 @@ NOTE: This is not perfect and there definitely can be refactoring done, especial
 |   -- static/            # contains static images, css files
 |   -- templates/         # contains html templates
 |-- data/                 # contains scripts to scrape data from external APIs and JSON files for scraped data
-|-- class_requirements/   # additional requirements for the class
+|-- class_requirements/   # contains additional requirements for the class
 ```
 
 ### Deployment

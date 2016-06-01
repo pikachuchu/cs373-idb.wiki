@@ -1,4 +1,8 @@
-### Debugging
+### Monitoring and Debugging
+
+In the [Google Cloud Console](https://console.cloud.google.com/), you can monitor and debug your deployed application:
+
+[[images/debug.png]]
 
 You can follow [these instructions](https://cloud.google.com/debugger/docs/setting-up-python-on-app-engine#build_push_and_deploy_your_application) to setup Stackdriver Debugger.
 

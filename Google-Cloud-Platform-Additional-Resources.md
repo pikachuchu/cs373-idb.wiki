@@ -10,4 +10,4 @@ If you have a lot of binary data (images, etc.), you may want to store it in [Go
 
 ### Docker
 
-If you want to run your application on [Docker containers](https://www.docker.com/), try [Google Container Engine](https://cloud.google.com/container-engine/docs/), which uses [Kubernetes](http://kubernetes.io/).
+If you want to run your application on [Docker containers](https://www.docker.com/), try [Google Container Engine](https://cloud.google.com/container-engine/docs/), which uses [Kubernetes](http://kubernetes.io/). Here's a [Kubernetes Course](https://www.udacity.com/course/scalable-microservices-with-kubernetes--ud615) by Udacity.

@@ -1,4 +1,4 @@
-The version of this application on the [gcloud-platform branch](https://github.com/pikachuchu/cs373-idb/tree/gcloud-platform) is hosted on Google Cloud Platform. The following are the specific technologies used. See [Additional Resources](https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Additional-Resources) for other things you can try.
+The version of this application on the [gcloud-platform branch](https://github.com/pikachuchu/cs373-idb/tree/gcloud-platform) is hosted on Google Cloud Platform. The following are the specific technologies used. See [Additional Resources](https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Additional-Resources) for a (non-comprehensive) list of other things you can try.
 
 ### Google App Engine
 

@@ -20,3 +20,5 @@ For a more in-depth overview of the Python Flexible Environment, see [here](http
 ### Flask/Flask-SQLAlchemy/Flask-Testing
 
 [Flask](http://flask.pocoo.org/) is a Python web framework. [Flask-SQLAlchemy](http://flask-sqlalchemy.pocoo.org/2.1/) is a Flask extension that provides support for [SQLAlchemy](http://www.sqlalchemy.org/). [Flask-Testing](http://pythonhosted.org/Flask-Testing/) is a Flask extension for unit testing Flask applications.
+
+See [Additional Resources](https://github.com/pikachuchu/cs373-idb/wiki/Google-Cloud-Platform-Additional-Resources) for other things you can try.

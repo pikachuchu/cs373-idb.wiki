@@ -17,7 +17,7 @@ NOTE: These steps have been tested on Mac OS X and the CS lab machines. See [her
 ### Creating Database on CloudSQL
 1. Follow the steps for [Create and configure a Cloud SQL instance and database](https://cloud.google.com/python/getting-started/using-cloud-sql#clone_the_sample_app). For [creating the CloudSQL instance](https://console.cloud.google.com/project/_/sql/create), the default options should be fine:
 
-[[images/cloudsql_1.png]]
+    [[images/cloudsql_1.png]]
 
 2. To access the database directly, follow [these steps](https://cloud.google.com/sql/docs/mysql-client#mysqlclient).
 

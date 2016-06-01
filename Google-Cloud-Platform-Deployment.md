@@ -35,4 +35,4 @@ Once you've tested that the application works locally, you can deploy it to Goog
 2. Run `$ gcloud preview app deploy`.
     - This uses the configuration specified in [app.yaml](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/app.yaml). The entire process may take up 15 minutes and will be longer the first time you deploy.
 3. View the application at [your-project-id].appspot.com.
-4. See [here](https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap) to setup a custom domain with Namecheap.
+4. See [here](https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap) for how to setup a custom domain with Namecheap.

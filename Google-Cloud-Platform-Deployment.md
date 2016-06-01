@@ -1,5 +1,5 @@
 ### Running Locally
-NOTE: These steps have been tested on Mac OS X and the CS lab machines. See [here](https://cloud.google.com/python/getting-started/using-cloud-sql#run_the_app_on_your_local_computer) for Windows.
+NOTE: These steps have been tested on Mac OS X and Linux (on the CS lab machines). See [here](https://cloud.google.com/python/getting-started/using-cloud-sql#run_the_app_on_your_local_computer) for Windows.
 
 1. Create a [Python virtual environment](http://docs.python-guide.org/en/latest/dev/virtualenvs/) and install dependencies.
     - Python 2: `$ virtualenv env`, Python 3: `$ virtualenv -p python3 env`
@@ -28,3 +28,11 @@ NOTE: These steps have been tested on Mac OS X and the CS lab machines. See [her
 3. To access the database directly, follow [these steps](https://cloud.google.com/sql/docs/mysql-client#mysqlclient).
 
 ### Deployment
+
+Once you've tested that the application works locally, you can deploy it to Google Cloud Platform.
+
+1. Make sure you have the [Google Cloud SDK installed](https://cloud.google.com/sdk/docs/).
+2. Run `$ gcloud preview app deploy`.
+    - This uses the configuration specified in [app.yaml](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/app.yaml). The entire process may take up 15 minutes and will be longer the first time you deploy.
+3. View the application at <your-project-id>.appspot.com.
+4. See [here](https://github.com/pikachuchu/cs373-idb/wiki/Custom-Domain-with-Namecheap) to setup a custom domain with Namecheap.

@@ -12,7 +12,7 @@ NOTE: These steps have been tested on Mac OS X and the CS lab machines. See [her
 2. Run the application.
     - `python main.py`
 
-3. View the application at http://localhost:8080/ or whichever port you specified in [main.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/main.py).
+3. View the application at [localhost:8080](http://localhost:8080/) or whichever port you specified in [main.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/main.py).
 
 ### Creating Database on CloudSQL
 

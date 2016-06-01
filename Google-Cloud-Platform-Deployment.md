@@ -21,7 +21,7 @@ NOTE: These steps have been tested on Mac OS X and the CS lab machines. See [her
 
 2. Create tables and populate them with data.
     - `$ python politicianhub/models.py`
-        - When you run [politicianhub/models.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/politicianhub/models.py) directly, the `_create_database()` function is called, which uses the same database configuration from [config.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/config.py), creates the database tables with `db.create_all()` and calls `populate_db()` from [politicianhub/data_loader.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/politicianhub/data_loader.py).
+        - When you run [politicianhub/models.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/politicianhub/models.py) directly, the `_create_database()` function is called, which uses the database configuration from [config.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/config.py), creates the database tables with `db.create_all()` and calls `populate_db()` from [politicianhub/data_loader.py](https://github.com/pikachuchu/cs373-idb/blob/gcloud-platform/politicianhub/data_loader.py).
 
     [[images/cloudsql_2.png]]
 
